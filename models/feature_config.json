@@ -1,0 +1,15 @@
+{
+  "descriptor_names": [
+    "MolWt",
+    "MolLogP",
+    "TPSA",
+    "NumHDonors",
+    "NumHAcceptors",
+    "NumRotatableBonds",
+    "RingCount",
+    "HeavyAtomCount"
+  ],
+  "morgan_radius": 2,
+  "morgan_bits": 2048,
+  "use_morgan": true
+}
